@@ -90,4 +90,5 @@ with gr.Blocks(
         outputs=[question_display, answer_box, next_btn, result, question_index, answers]
     )
 
-ui.queue().launch()
+if __name__ == "__main__":
+    ui.queue().launch()
